@@ -1,5 +1,6 @@
 -- Team 53: Library Management System DDL
 -- Anil Verman & Alexander Lott
+-- set up database schema and insert initial data
 
 SET FOREIGN_KEY_CHECKS = 0;
 START TRANSACTION;

@@ -1,4 +1,6 @@
 -- Group 53 Procedure Language SQL queries
+-- Anil Verman & Alexander Lott
+-- add stored procedures for the library management system
 
 DROP PROCEDURE IF EXISTS beaverton_library_reset_database;
 DROP PROCEDURE IF EXISTS beaverton_library_add_book;
